@@ -49,6 +49,7 @@ Make sure to check the in-game instructions for any additional controls.
 
 - **Pygame**: For game development framework
 - **Stars and Meteors Graphics**: 
+
 ![rocket](https://github.com/user-attachments/assets/735fb352-e966-41d8-8d5d-1012ae696614)
 ![rocket_background](https://github.com/user-attachments/assets/00cb8762-2ed9-495b-ad61-1647057af1c2)
 ![star](https://github.com/user-attachments/assets/c6260668-2ef8-4134-81bf-ceb9cc9bdcb2)
@@ -71,4 +72,4 @@ Thanks to everyone who contributed to the development of Rocket Game!
    - Verify that your keyboard is properly connected and recognized by the system.
    - Check the control settings in the game configuration file.
 
-If you encounter any other issues, please check the [issues page](https://github.com/yourusername/rocket-game/issues) or contact us for support.
+If you encounter any other issues, please contact us for support.
