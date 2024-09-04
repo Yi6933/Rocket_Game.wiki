@@ -9,4 +9,3 @@ Hi! Welcome to the wiki for our Pygame project!
 - **Meteors**: Avoid meteors to prevent game over.
 
 Explore the pages below for more details on installation, gameplay, and controls.
-Halo
