@@ -2,7 +2,7 @@
 
 ## Developers
 
-- **Yeap Ming Tao, Toh Jun Yi, Hang Su Yuan**: Main Developer
+- Main Developer: **Yeap Ming Tao, Toh Jun Yi, Hang Su Yuan**
 
 ## Assets
 
