@@ -1,8 +1,7 @@
 # Controls
 
 Use the following controls to navigate the rocket:
-
-- 
+ 
 | Keys       | Role       |
 |------------|------------|
 | a / ←      | Move Left  |
