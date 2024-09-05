@@ -2,6 +2,10 @@
 
 Use the following controls to navigate the rocket:
 
-- **Arrow Keys**: Move the rocket left, and right.
+- 
+| Keys       | Role       |
+|------------|------------|
+| a / ←      | Move Left  |
+| d / →      | Move Right |
 
 Make sure to check the in-game instructions for any additional controls.
